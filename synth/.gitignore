@@ -1,0 +1,20 @@
+# Compiled binaries
+melody_gen
+melody_gen_ranked
+melody_gen_fm
+*.exe
+*.o
+
+# Generated MIDI and WAV outputs
+output/
+generated_midis/
+ranked_midis/
+ranked_fm_output/
+*.mid
+*.wav
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
